@@ -13,6 +13,10 @@ categories = ["command-line-utilities"]
 name = "polymarket"
 path = "src/main.rs"
 
+[[bin]]
+name = "recover_usdc"
+path = "src/bin/recover_usdc.rs"
+
 [dependencies]
 polymarket-client-sdk = { version = "0.4", features = ["gamma", "data", "bridge", "clob", "ctf"] }
 alloy = { version = "1.6.3", default-features = false, features = ["providers", "sol-types", "contract", "reqwest", "reqwest-rustls-tls", "signer-local", "signers"] }
